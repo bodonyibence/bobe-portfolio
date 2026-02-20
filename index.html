@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Saját Portfólióm - Bodonyi Bence</title>
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#home" class="logo">Kezdőlap</a>
+            <ul class="nav-links">
+                <li><a href="#about-me">Rólam</a></li>
+                <li><a href="#studies">Tanulmányok</a></li>
+                <li><a href="#portfolio">Munkáim</a></li>
+                <li><a href="#contact">Kapcsolat</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header id="home" class="hero">
+        <div class="video-background">
+            <video autoplay muted loop playsinline id="bg-video">
+                <source src="images/backrounds/hatterblue.mp4" type="video/mp4">
+                A böngésződ nem támogatja a videót.
+            </video>
+        </div>
+
+        <div class="container hero-content">
+            <div class="text-area">
+                <h1>Üdvözöllek! <br>A nevem <span class="highlight">Bodonyi Bence</span></h1>
+                <p>Tanuló és kreatív alkotó vagyok. <br> Ezen a weboldalon bemutatom munkáimat és érdeklődési körömet.</p>
+                <a href="#portfolio" class="btn">Portfólióm</a>
+            </div>
+            
+            <div class="image-area">
+                <div class="profile-wrapper">
+                    <div class="bouncing-arrow">▼</div>
+                    <a href="#about-me" class="profile-link">
+                        <div class="profile-placeholder">
+                            <img src="images/myself/profile.jpg" alt="Rólam készült fotó">
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section id="about-me" class="section">
+        <div class="container">
+            <h2 class="section-title">Bemutatkozás</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Üdv, Bodonyi Bence vagyok!</h3>
+                    <p>Már gyermekkorom óta élénk érdeklődést mutatok az informatika valamennyi területe iránt, és meggyőződésem, hogy ez a szakterület meghatározó szerepet tölt be a jövő alakításában. Emellett közel 14 éve versenyszerűen karatézom, amely az évek során életem szerves részévé vált. <br>Mivel mind az informatikában, mind a karatéban erősségeimre tudok építeni, hosszú távú célom, hogy e két, számomra kiemelten fontos területet ötvözzem. A jövőben egy olyan innovatív, úttörő megoldás megalkotására törekszem, amely új perspektívát nyit a karate sportágában, és hozzájárul annak fejlődéséhez, valamint nemzetközi szintű elismertségének erősítéséhez.</p>
+                </div>
+                <div class="about-gallery">
+                    <div class="gallery-item"><img src="images/myself/vbme.jpg" alt="Munka"></div>
+                    <div class="gallery-item"><img src="images/myself/basport.jpg" alt="Hobbi"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="studies" class="section bg-light">
+        <div class="container">
+            <h2 class="section-title">Tanulmányok és Gyakorlat</h2>
+            <div class="timeline">
+                <div class="timeline-item interactive-card" onclick="openModal('school-modal')" role="button" tabindex="0">
+                    <div class="card-icon">🎓</div>
+                    <h3>Középiskola</h3>
+                    <p>2020 - 2026</p>
+                    <p><strong>Részletekért kattints!</strong></p>
+                </div>
+
+                <div class="timeline-item interactive-card" onclick="openModal('intern-modal')" role="button" tabindex="0">
+                    <div class="card-icon">💼</div>
+                    <h3>Szakmai Gyakorlat</h3>
+                    <p>2025</p>
+                    <p><strong>Részletekért kattints!</strong></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio" class="section">
+        <div class="container">
+            <h2 class="section-title">Portfólióm</h2>
+            <div class="portfolio-grid">
+                
+                <div class="card interactive-card" onclick="openModal('project1-modal')">
+                    <div class="media-placeholder">
+                        <img src="images/project1/smarthome_kit2.jpg" alt="Okosotthon projekt">
+                    </div>
+                    <div class="card-info">
+                        <h3>Projekt 1</h3>
+                        <p>Arduino Uno <br> Okos otthon rendszer <br> 🏠 </p>
+                    </div>
+                </div>
+
+                <div class="card interactive-card" onclick="openModal('project2-modal')">
+                    <div class="media-placeholder">
+                        <img src="images/project2/trafficlight_logo1.jpg" alt="Hálózatépítés">
+                    </div>
+                    <div class="card-info">
+                        <h3>Projekt 2</h3>
+                        <p>Közlekedési lámpa <br> 🔴🟡🟢</p>
+                    </div>
+                </div>
+
+                <div class="card interactive-card" onclick="openModal('project3-modal')">
+                    <div class="media-placeholder">
+                        <img src="images/project3/binar_logo.jpg" alt="PLC Programozás">
+                    </div>
+                    <div class="card-info">
+                        <h3>Projekt 3</h3>
+                        <p>Bináris számrendzser <br> 0️⃣ & 1️⃣</p>
+                    </div>
+                </div>
+
+                <div class="card interactive-card" onclick="openModal('project4-modal')">
+                    <div class="media-placeholder">
+                        <img src="images/project4/ultrasound_logo.jpg" alt="Webfejlesztés">
+                    </div>
+                    <div class="card-info">
+                        <h3>Projekt 4</h3>
+                        <p>Ultrahangos távolságmérő <br> 🔊 </p>
+                    </div>
+                </div>
+
+                <div class="card interactive-card" onclick="openModal('project5-modal')">
+                    <div class="media-placeholder">
+                        <img src="images/project5/self-smarthomekit-logo.jpg" alt="Mobilalkalmazás Fejlesztés">
+                    </div>
+                    <div class="card-info">
+                        <h3>Projekt 5</h3>
+                        <p>Saját Okos Otthon <br> 🏰 </p>
+                    </div>
+                </div>
+
+                <div class="card interactive-card" onclick="openModal('project6-modal')">
+                    <div class="media-placeholder">
+                        <img src="images/project6/pc-maintain-logo.jpg" alt="PLC Programozás">
+                    </div>
+                    <div class="card-info">
+                        <h3>Projekt 6</h3>
+                        <p>PC - Karbantartás <br> ⚙️ + 🛠</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section bg-light">
+        <div class="container">
+            <h2 class="section-title">Kapcsolat</h2>
+            <div class="contact-box">
+                <p><strong>Email:</strong> bodonyibence@gmail.com</p>
+                <p><strong>Mobil:</strong> +36 12 123 4567</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Minden jog fenntartva - Bodonyi Bence</p>
+    </footer>
+
+    <div id="school-modal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('school-modal')">&times;</span>
+            <h2>Középiskolai Tanulmányok</h2>
+            <div class="modal-body">
+                <div class="modal-gallery">
+                    <img src="images/studies/tlogo.jpg" alt="Iskola">
+                    <img src="images/studies/tkep.jpg" alt="Iskola">
+                </div>
+                <div class="modal-text">
+                    <p><a href="https://trefort.bmszc.hu/">BMSZC Trefort Ágoston Két Tanítási Nyelvű Technikum</a>. <br> Ipari Informatikai Technikusi képzésre járok, ahol PLC programozást, Hálózat építést, Mikrovezérlők beállítását tanulom. Számos érdekes gyakorlati feladatot próbálhattunk ki az iskola által, amivel alaposan felkészülhettünk a technikusi vizsgára.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="intern-modal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('intern-modal')">&times;</span>
+            <h2>Szakmai Gyakorlat</h2>
+            <div class="modal-body">
+                <div class="modal-gallery">
+                    <img src="images/studies/gylogo.png" alt="Gyakorlat">
+                    <img src="images/studies/gykep.png" alt="Gyakorlat">
+                </div>
+                <div class="modal-text">
+                    <p><a href="https://www.akkszalezi.hu/rolunk/">Bosco Szaléziak -- Szalézi Ágazati Képzőközpont</a> <br> A 2025-ös gyakorlatomat itt töltöttem el. Rengeteg tapasztalattal és érdekes tudnivalókkal távoztunk-e helyről. Fantasztikus tanárokkal sikerült megismerkednünk és segítségükkel elsajátítanunk a WEB fejlesztést és programozást, valamint a Hardveres modulok szerelését. A szakmai gyakorlatom alatt szereztem meg azt a tudást, amit a Portfóliómba szeretnék bemutatni.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="project1-modal" class="modal modal-large">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('project1-modal')">&times;</span>
+            <h2>Projekt 1: Arduino Uno Okos Otthon Rendszer 🏠</h2>
+            <div class="project-detail-grid">
+                <div class="project-notes">
+                    <h3>Arduino Uno Okos Otthon Rendszer</h3>
+                    <p>Ez a project egy Arduino Uno alapú okos otthon rendszer fejlesztése volt, amelyben a különböző eszközök közötti kommunikáció és automatizálás volt a cél.</p>
+                </div>
+                <div class="project-media-content">
+                    <div class="modal-gallery">
+                        <img src="images/project1/arduino-inside.jpg" alt="Kép 1">
+                        <img src="images/project1/arduino-inside2.jpg" alt="Kép 2">
+                        <img src="images/project1/arduino-outside.jpg" alt="Kép 3">
+                        <img src="images/project1/arduino-outside2.jpg" alt="Kép 4">
+                    </div>
+                    <div class="video-container">
+                        <video controls><source src="images/project1/arduinohomekit.mp4" type="video/mp4"></video>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="project2-modal" class="modal modal-large">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('project2-modal')">&times;</span>
+            <h2>Projekt 2: Közlekedési lámpa 🚦</h2>
+            <div class="project-detail-grid">
+                <div class="project-notes">
+                    <h3>Forgalmi lámpa tervezése</h3>
+                    <p>Ez a project egy közlekedési lámpa kivitelezését tette lehetővé. <br> Elősször a project fizikai részét kellett kialakítani. MIután sikeresen össze kötöttük a LEDeket, az Arduino IDE-ben programoztuk a vezérlőkódját.</p>
+                </div>
+                <div class="project-media-content">
+                    <div class="modal-gallery">
+                        <img src="images/project2/trafficlight1.jpg" alt="Kép 1">
+                        <img src="images/project2/trafficlight2.jpg" alt="Kép 2">
+                    </div>
+                    <div class="video-container">
+                        <video controls><source src="images/project2/trafficlight.mp4" type="video/mp4"></video>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="project3-modal" class="modal modal-large">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('project3-modal')">&times;</span>
+            <h2>Projekt 3: Bináris számrendszer 0️⃣ & 1️⃣</h2>
+            <div class="project-detail-grid">
+                <div class="project-notes">
+                    <h3>Ledek Bináris felkapcsolása</h3>
+                    <p>Ez a project egy ESP32 alapú rendszer fejlesztése volt, amelyben a bináris számokat megjelenítő LEDeket vezéreltük. Miután a LEDeket és a gombokat bekötöttük a breadboardba, az Arduino IDE-ben programoztuk a vezérlőkódját. <br> Amint látható az egyik gomb segítségével a bináris kódot tudjuk felfelé kapcsolni. A másik gomb segítségével pedig lefelé.</p>
+                </div>
+                <div class="project-media-content">
+                    <div class="modal-gallery">
+                        <img src="images/project3/binars1.jpg" alt="Kép 1">
+                        <img src="images/project3/binars2.jpg" alt="Kép 2">
+                    </div>
+                    <div class="video-container">
+                        <video controls><source src="images/project3/binars.mp4" type="video/mp4"></video>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="project4-modal" class="modal modal-large">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('project4-modal')">&times;</span>
+            <h2>Projekt 4: Ultrahangos távolságmérő 🔊</h2>
+            <div class="project-detail-grid">
+                <div class="project-notes">
+                    <h3>Ultrahang távolság mérés</h3>
+                    <p>Ez a projekt egy ultrahang távolság mérő rendszer kivitelezését tette lehetővé. <br> A projekt során egy ultrahang szenzort használtunk, amely a távolságot méri és az Arduino IDE-ben programozott kóddal megjeleníti az értéket. Elösször egy LED segítségével láthatóvá tettük az értéket. Majd egy passiv buzzer segítségével hangjelzést adtunk a különböző távolságokhoz.</p>
+                </div>
+                <div class="project-media-content">
+                    <div class="modal-gallery">
+                        <img src="images/project4/ultrasound1.jpg" alt="Kép 1">
+                        <img src="images/project4/ultrasound2.jpg" alt="Kép 2">
+                    </div>
+                    <div class="video-container">
+                        <video controls><source src="images/project4/ultrasound.mp4" type="video/mp4"></video>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div id="project5-modal" class="modal modal-large">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('project5-modal')">&times;</span>
+            <h2>Projekt 5: Saját Okos Otthon 🏰</h2>
+            <div class="project-detail-grid">
+                <div class="project-notes">
+                    <h3>Szakmai Jegyzetek</h3>
+                    <p>Saját otthonunkban is rendelkezünk okosotthon rendszerrel, amelyet egy mobil aplikációval tudunk vezérelni. E-mellett van egy google assistant is, amely segíti a különböző feladatok elvégzését hangvezérléssel. Mivel még egy ideiglenes rendzserről van szó, igy csak angolul lehet vezérelni. Szeretném idővel kivitelezni, hogy a rendszer teljesen magyar nyelven is működjön.</p>
+                </div>
+                <div class="project-media-content">
+                    <div class="modal-gallery">
+                        <img src="images/p5_1.jpg" alt="Kép 1">
+                        <img src="images/p5_2.jpg" alt="Kép 2">
+                    </div>
+                    <div class="video-container">
+                        <video controls><source src="videos/p5.mp4" type="video/mp4"></video>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div id="project6-modal" class="modal modal-large">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('project6-modal')">&times;</span>
+            <h2>Projekt 6: PC - Karbantartás ⚙️ + 🛠</h2>
+            <div class="project-detail-grid">
+                <div class="project-notes">
+                    <h3>Szakmai Jegyzetek</h3>
+                    <p>PC hardveres karbantartás, frissítések és hibaelhárítás. Édesapám segítségével számos PC-t karbantartottunk.</p>
+                </div>
+                <div class="project-media-content">
+                    <div class="modal-gallery">
+                        <img src="images/p6_1.jpg" alt="Kép 1">
+                        <img src="images/p6_2.jpg" alt="Kép 2">
+                    </div>
+                    <div class="video-container">
+                        <video controls><source src="videos/p6.mp4" type="video/mp4"></video>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function openModal(modalId) {
+            const targetModal = document.getElementById(modalId);
+            if (targetModal) {
+                targetModal.style.display = "flex";
+                document.body.style.overflow = "hidden";
+            }
+        }
+
+        function closeModal(modalId) {
+            const targetModal = document.getElementById(modalId);
+            if (targetModal) {
+                targetModal.style.display = "none";
+                document.body.style.overflow = "auto";
+            }
+        }
+
+        window.onclick = function(event) {
+            if (event.target.classList.contains('modal')) {
+                event.target.style.display = "none";
+                document.body.style.overflow = "auto";
+            }
+        }
+    </script>
+</body>
+</html>
